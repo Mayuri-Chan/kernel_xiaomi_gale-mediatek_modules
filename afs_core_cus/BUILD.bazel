@@ -15,9 +15,9 @@ define_mgk_ko(
         "Kbuild",
         "Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/afs_common_utils:headers",
+        "//vendor/xiaomi/modules-mediatek/afs_common_utils:headers",
     ],
     outs = ["jank_detection_core.ko"],
-    deps = ["//vendor/mediatek/kernel_modules/afs_common_utils:jank_detection_common_utils"],
+    deps = ["//vendor/xiaomi/modules-mediatek/afs_common_utils:jank_detection_common_utils"],
 )
 

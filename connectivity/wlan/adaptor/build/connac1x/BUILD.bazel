@@ -14,12 +14,12 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/connectivity/wlan/adaptor:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/common:headers",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/wlan/adaptor:sources",
+        "//vendor/xiaomi/modules-mediatek/connectivity/common:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/common:wmt_drv",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
+        "//vendor/xiaomi/modules-mediatek/connectivity/common:wmt_drv",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:conninfra",
     ],
 )

@@ -11,10 +11,10 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam:public_headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/mtkcam/camsys:camsys",
-        "//vendor/mediatek/kernel_modules/mtkcam/mtk-mae:mtk_mae",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/camsys:camsys",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/mtk-mae:mtk_mae",
     ],
 )

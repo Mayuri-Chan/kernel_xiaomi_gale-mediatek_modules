@@ -31,9 +31,9 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/imgsys/isp8:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/common:public_headers",
-        #"//vendor/mediatek/kernel_modules/mtkcam/imgsys/imgsys/isp8:kbuild_makefiles",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/imgsys/isp8:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/common:public_headers",
+        #"//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/imgsys/isp8:kbuild_makefiles",
     ],
 
     outs = mgk_frm_sync_outs,

@@ -21,7 +21,7 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam:public_headers",
     ],
 
     outs = mgk_aie_outs,

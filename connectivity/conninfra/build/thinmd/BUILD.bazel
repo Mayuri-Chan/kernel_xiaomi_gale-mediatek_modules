@@ -18,10 +18,10 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/wwan/tmi3:tmi3_headers",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:sources",
+        "//vendor/xiaomi/modules-mediatek/wwan/tmi3:tmi3_headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:sources",
     ],
     deps=[
-        "//vendor/mediatek/kernel_modules/wwan/tmi3:tmi3"
+        "//vendor/xiaomi/modules-mediatek/wwan/tmi3:tmi3"
     ]
 )

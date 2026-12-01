@@ -15,8 +15,8 @@ define_mgk_ko(
         "**/Makefile",
     ]) + [
         "Kbuild.include",
-        "//vendor/mediatek/kernel_modules/connectivity/common:headers",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/common:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:headers",
     ],
     outs = [
         "Build/connac2x/fmradio_drv_connac2x.ko",
@@ -29,7 +29,7 @@ define_mgk_ko(
         "Build/soc/fmradio_drv_soc.ko",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/common:wmt_drv",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
+        "//vendor/xiaomi/modules-mediatek/connectivity/common:wmt_drv",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:conninfra",
     ],
 )

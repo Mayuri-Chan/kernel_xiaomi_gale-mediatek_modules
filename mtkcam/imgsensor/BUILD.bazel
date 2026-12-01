@@ -24,13 +24,13 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/mtkcam:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam:kbuild_makefiles",
-        "//vendor/mediatek/kernel_modules/mtkcam/cam_cal:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/cam_cal/src_v4l2:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam:kbuild_makefiles",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/cam_cal:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/cam_cal/src_v4l2:public_headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/mtkcam/cam_cal/src_v4l2/custom:mtk_cam_cal",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/cam_cal/src_v4l2/custom:mtk_cam_cal",
     ],
     outs = [
         "src-v4l2/imgsensor-glue/imgsensor-glue.ko",

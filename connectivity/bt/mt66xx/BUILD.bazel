@@ -38,12 +38,12 @@ define_mgk_ko(
         "Kbuild",
         "btif/Kbuild",
     ] + [
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:headers",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/connfem:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:headers",
     ],
     outs = ["bt_drv_{}.ko".format(p) for p in platforms],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:connfem",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:conninfra",
+        "//vendor/xiaomi/modules-mediatek/connectivity/connfem:connfem",
     ],
 )

@@ -33,15 +33,15 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) +[
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/common:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/imgsys/isp71:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/imgsys/isp7s:public_headers",
-        "//vendor/mediatek/kernel_modules/mtkcam/imgsys/imgsys/isp7sp:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/common:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/imgsys/isp71:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/imgsys/isp7s:public_headers",
+        "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys/imgsys/isp7sp:public_headers",
     ],
 
    # deps = [
-   #     "//vendor/mediatek/kernel_modules/mtkcam/imgsys:imgsys",
-   #      "//vendor/mediatek/kernel_modules/mtkcam/mtk-ipesys-me:mtk-ipesys-me",
+   #     "//vendor/xiaomi/modules-mediatek/mtkcam/imgsys:imgsys",
+   #      "//vendor/xiaomi/modules-mediatek/mtkcam/mtk-ipesys-me:mtk-ipesys-me",
    # ],
 
     outs = mgk_hcp_outs,

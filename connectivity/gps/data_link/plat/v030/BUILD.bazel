@@ -14,11 +14,11 @@ define_mgk_ko(
         "**/Kbuild",
         "**/Makefile",
     ]) + [
-        "//vendor/mediatek/kernel_modules/connectivity/gps:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/gps/data_link:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/gps:sources",
+        "//vendor/xiaomi/modules-mediatek/connectivity/gps/data_link:sources",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:conninfra",
     ],
 )

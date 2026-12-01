@@ -11,14 +11,14 @@ define_mgk_ko(
     srcs = glob([
         "**",
     ]) + [
-        "//vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m:sources",
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:headers",
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/wlan/core/gen4m:sources",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:headers",
+        "//vendor/xiaomi/modules-mediatek/connectivity/connfem:headers",
     ],
     deps = [
-        "//vendor/mediatek/kernel_modules/connectivity/conninfra:conninfra",
-        "//vendor/mediatek/kernel_modules/connectivity/connfem:connfem",
-        "//vendor/mediatek/kernel_modules/connectivity/wlan/adaptor/wlan_page_pool:wlan_page_pool",
-        "//vendor/mediatek/kernel_modules/connectivity/wlan/adaptor/build/connac3x:wmt_chrdev_wifi_connac3",
+        "//vendor/xiaomi/modules-mediatek/connectivity/conninfra:conninfra",
+        "//vendor/xiaomi/modules-mediatek/connectivity/connfem:connfem",
+        "//vendor/xiaomi/modules-mediatek/connectivity/wlan/adaptor/wlan_page_pool:wlan_page_pool",
+        "//vendor/xiaomi/modules-mediatek/connectivity/wlan/adaptor/build/connac3x:wmt_chrdev_wifi_connac3",
     ],
 )
