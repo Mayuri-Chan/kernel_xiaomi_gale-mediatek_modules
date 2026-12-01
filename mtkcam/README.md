@@ -124,13 +124,13 @@ The fundamental command is
 #### Example - camsys standalone build
 
 - \<options\> are `--verbose_failures --sandbox_debug`
-- \<build setting\> is `--//build/bazel_mgk_rules:kernel_version=6.1`
+- \<build setting\> is `--//vendor/mediatek/bazel_mgk_rules:kernel_version=6.1`
 - {pacakge name} is `vendor/xiaomi/modules-mediatek/mtkcam/camsys`
 - {target name} is `camsys.6.1.userdebug`
 
 ```bash
 cd kernel
-./tools/bazel build --verbose_failures --sandbox_debug --//build/bazel_mgk_rules:kernel_version=6.1 //vendor/xiaomi/modules-mediatek/mtkcam/camsys:camsys.6.1.userdebug
+./tools/bazel build --verbose_failures --sandbox_debug --//vendor/mediatek/bazel_mgk_rules:kernel_version=6.1 //vendor/xiaomi/modules-mediatek/mtkcam/camsys:camsys.6.1.userdebug
 ```
 
 The mtkcam kernel modules should be put into the `/vendor/lib/modules` folder.
